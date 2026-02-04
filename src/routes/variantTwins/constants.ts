@@ -1,0 +1,1 @@
+export const DEFAULT_NO_OF_RECORDS = 10_000;

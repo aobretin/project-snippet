@@ -1,0 +1,19 @@
+h1 {
+  @apply text-title-1 leading-9;
+}
+
+h2 {
+  @apply text-title-2 leading-6 tracking-[0.12px];
+}
+
+h3 {
+  @apply text-title-3 leading-6 tracking-[0.12px];
+}
+
+h4 {
+  @apply text-title-4 leading-4 tracking-[0.08px];
+}
+
+h5 {
+  @apply text-title-5 leading-4 tracking-[0.8px];
+}
